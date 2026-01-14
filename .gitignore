@@ -1,0 +1,13 @@
+# Python scripts used for setup
+merge_configs.py
+
+# Backup files
+config_areas_backup.json
+
+# System files
+.DS_Store
+.vscode/
+*.log
+
+# Node modules (if any)
+node_modules/

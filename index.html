@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Security headers -->
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="X-Frame-Options" content="SAMEORIGIN">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+
+    <title>Loading...</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app-container">
+        <!-- Page header (populated from config.json) -->
+        <h1 id="page-title"></h1>
+
+        <!-- Main image container -->
+        <div id="image-container">
+            <div id="image-wrapper">
+                <img id="game-image" src="Game-Table.webp" alt="Interactive Game Table">
+                <svg id="hotspot-overlay" preserveAspectRatio="xMidYMid meet"></svg>
+            </div>
+        </div>
+
+        <!-- Zoom level indicator -->
+        <div id="zoom-indicator">100%</div>
+
+        <!-- Tooltip element -->
+        <div id="tooltip" class="hidden">
+            <div class="tooltip-title"></div>
+            <div class="tooltip-description"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

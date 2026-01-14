@@ -1,0 +1,208 @@
+/* CSS Variables for theming */
+:root {
+    --bg-color: #0a0a0a;
+    --tooltip-bg: rgba(20, 20, 25, 0.92);
+    --tooltip-border: rgba(255, 255, 255, 0.15);
+    --tooltip-title-color: #ffffff;
+    --tooltip-desc-color: #b0b0b0;
+    --glow-color: rgba(180, 210, 255, 0.85);
+    --glow-color-strong: rgba(200, 225, 255, 1);
+    --glow-color-locked: rgba(220, 240, 255, 1);
+}
+
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: var(--bg-color);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif, 'Microsoft YaHei', 'PingFang SC', 'Hiragino Sans GB', sans-serif;
+}
+
+/* Main container */
+#app-container {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Page title header */
+#page-title {
+    color: #ffffff;
+    font-size: 28px;
+    font-weight: 500;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin: 0;
+    padding: 20px 32px 28px 32px;
+    text-align: center;
+    width: 100%;
+    background: linear-gradient(180deg,
+        rgba(255, 255, 255, 0.08) 0%,
+        rgba(255, 255, 255, 0.03) 40%,
+        transparent 100%);
+    flex-shrink: 0;
+}
+
+/* Image container - maintains aspect ratio and scales */
+#image-container {
+    position: relative;
+    width: 100%;
+    height: calc(100vh - 90px);
+    padding: 10px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+/* Wrapper for zoom/pan transformations */
+#image-wrapper {
+    position: relative;
+    transform-origin: center center;
+    display: inline-block;
+}
+
+#game-image {
+    max-width: 100%;
+    max-height: calc(100vh - 110px);
+    object-fit: contain;
+    display: block;
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+/* Zoom indicator */
+#zoom-indicator {
+    position: fixed;
+    bottom: 70px;
+    right: 20px;
+    padding: 6px 12px;
+    background: rgba(30, 30, 35, 0.95);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 4px;
+    color: #aaa;
+    font-size: 12px;
+    font-family: monospace;
+    z-index: 800;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    pointer-events: none;
+}
+
+#zoom-indicator.visible {
+    opacity: 1;
+}
+
+/* SVG overlay for hotspots - positioned over the image within wrapper */
+#hotspot-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+/* Cursor styles for zoom/pan */
+#image-container.grabbing {
+    cursor: grabbing !important;
+}
+
+#image-container.grab {
+    cursor: grab;
+}
+
+#hotspot-overlay polygon,
+#hotspot-overlay path {
+    pointer-events: all;
+    cursor: pointer;
+    fill: transparent;
+    stroke: transparent;
+    stroke-width: 3;
+    transition: filter 0.2s ease, stroke 0.2s ease, stroke-width 0.2s ease;
+}
+
+/* Hover glow effect - bright with bluish hue */
+#hotspot-overlay polygon:hover,
+#hotspot-overlay path:hover,
+#hotspot-overlay polygon.active,
+#hotspot-overlay path.active {
+    stroke: var(--glow-color-strong);
+    stroke-width: 4;
+    filter: drop-shadow(0 0 6px var(--glow-color))
+            drop-shadow(0 0 12px var(--glow-color))
+            drop-shadow(0 0 20px var(--glow-color-strong));
+}
+
+/* Locked/clicked state - even stronger glow */
+#hotspot-overlay polygon.locked,
+#hotspot-overlay path.locked {
+    stroke: var(--glow-color-locked);
+    stroke-width: 5;
+    filter: drop-shadow(0 0 8px var(--glow-color-strong))
+            drop-shadow(0 0 16px var(--glow-color-strong))
+            drop-shadow(0 0 28px var(--glow-color-locked))
+            drop-shadow(0 0 40px var(--glow-color));
+}
+
+/* Tooltip styling */
+#tooltip {
+    position: fixed;
+    max-width: 320px;
+    min-width: 180px;
+    padding: 14px 18px;
+    background: var(--tooltip-bg);
+    border: 1px solid var(--tooltip-border);
+    border-radius: 8px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5),
+                0 0 20px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    z-index: 1000;
+    pointer-events: none;
+    opacity: 0;
+    transform: translateY(5px);
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+#tooltip.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+#tooltip.locked {
+    pointer-events: auto;
+}
+
+#tooltip.hidden {
+    display: none;
+}
+
+.tooltip-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--tooltip-title-color);
+    margin-bottom: 8px;
+    line-height: 1.3;
+}
+
+.tooltip-description {
+    font-size: 14px;
+    color: var(--tooltip-desc-color);
+    line-height: 1.5;
+}
