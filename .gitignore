@@ -11,3 +11,4 @@ config_areas_backup.json
 
 # Node modules (if any)
 node_modules/
+.vercel

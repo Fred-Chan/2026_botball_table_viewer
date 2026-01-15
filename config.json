@@ -6,116 +6,116 @@
     },
     "tooltips": {
         "lower-start-box": {
-            "title": "下方起始区",
-            "description": "下方起始区可以得分所有类型的游戏道具。滚筒 (Drums) 和机器人 (Botguy) 都会使该区域的得分倍增 2 倍。"
+            "title": "下层启动盒 Lower Start Box",
+            "description": "下层启动盒可以得分所有类型的游戏道具。圆筒 (Drums) 和机器人 (Botguy) 都会使该区域的得分倍增 2 倍。"
         },
         "upper-start-box": {
-            "title": "上方起始区",
-            "description": "上方起始区可以得分所有类型的游戏道具。该区域的倍数为机器人数量加 2。"
+            "title": "上层启动盒 Upper Start Box",
+            "description": "上层启动盒可以得分所有类型的游戏道具。该区域的倍数为机器人数量加 2。"
         },
         "warehouse-floor": {
-            "title": "仓库地板",
-            "description": "仓库地板可以得分所有类型的游戏道具。包装材料也可以按照该区域胶带分隔的不同部分进行分类。该区域的倍数为已分类部分的数量。"
+            "title": "仓库地面 Warehouse Floor",
+            "description": "仓库地面可以得分所有类型的游戏道具。包装材料也可以按照该区域胶带分隔的不同部分进行分类。该区域的倍数为已分类部分的数量。"
         },
         "upper-warehouse": {
-            "title": "上层仓库",
-            "description": "上层仓库可以得分包装材料和机器人 (Botguy)。如果表面上没有包装材料（干净的平台），您还可以获得额外分数。该区域的倍数为区域内的机器人数量。"
+            "title": "仓库上层 Upper Warehouse",
+            "description": "仓库上层可以得分包装材料和机器人 (Botguy)。如果表面上没有包装材料（干净的平台），您还可以获得额外分数。该区域的倍数为区域内的机器人数量。"
         },
         "packaging-bins": {
-            "title": "包装材料箱",
-            "description": "包装材料箱可以得分包装材料。包装材料可以分类放置（至少两个相同颜色）或配对放置（仅成对的橙色和蓝色包装材料）。倍数为已分类箱子的数量加 1，以及返回到包装中心的箱子数量。"
+            "title": "包装箱 Packaging Bins",
+            "description": "包装箱可以得分包装材料。包装材料可以分类放置（至少两个相同颜色）或配对放置（仅成对的橙色和蓝色包装材料）。倍数为已分类箱子的数量加 1，以及返回到包装中心的箱子数量。"
         },
         "packaging-bin-storage": {
-            "title": "包装材料箱存储区",
-            "description": "包装材料箱存储区是比赛开始时包装箱的存放位置，箱子需要与胶带边界和 PVC 管的边缘齐平放置。"
+            "title": "包装箱存储区 Packaging Bin Storage",
+            "description": "包装箱存储区是比赛开始时包装箱的存放位置，箱子需要与胶带边界和 PVC 管的边缘齐平放置。"
         },
         "packaging-center": {
-            "title": "包装中心",
-            "description": "包装中心可以得分包装材料箱。"
+            "title": "包装中心 Packaging Center",
+            "description": "包装中心可以得分包装箱。"
         },
         "internal-loading-dock": {
-            "title": "内部装卸区",
-            "description": "内部装卸区位于通往上层仓库的坡道旁边。它可以得分板条箱或放有板条箱的托盘，无论是否分类。倍数为放有板条箱的托盘数量。"
+            "title": "内部装卸区 Internal Loading Dock",
+            "description": "内部装卸区位于通往仓库上层的斜坡旁边。它可以得分板条箱或放有板条箱的托盘，无论是否分类。倍数为放有板条箱的托盘数量。"
         },
         "external-loading-dock": {
-            "title": "外部装卸区",
-            "description": "外部装卸区位于桌面边缘，靠近自动滚筒投放系统 (ADDS)。它可以得分板条箱或放有板条箱的托盘，无论是否分类。倍数为放有板条箱的托盘数量。"
+            "title": "外部装卸区 External Loading Dock",
+            "description": "外部装卸区位于桌面边缘，靠近圆筒投放器 (ADDS)。它可以得分板条箱或放有板条箱的托盘，无论是否分类。倍数为放有板条箱的托盘数量。"
         },
         "shared-warehouse-area": {
-            "title": "共享仓库区",
-            "description": "共享仓库区不对任何游戏道具计分。机器人 (Botguy) 和两个棕色（万能）板条箱的起始位置在该区域。"
+            "title": "共享仓库区 Shared Warehouse",
+            "description": "共享仓库区不对任何游戏道具计分。机器人 (Botguy) 和两个大棕箱（万能）的起始位置在该区域。"
         },
         "drum-storage": {
-            "title": "滚筒存储柱",
-            "description": "可以存储和得分滚筒的 PVC 立柱。已分类的立柱得分更高，两个立柱上都有滚筒时获得 2 倍倍数。"
+            "title": "圆筒存储器 Drum Storage",
+            "description": "可以存储和得分圆筒的 PVC 立柱。已分类的立柱得分更高，两个立柱上都有圆筒时获得 2 倍倍数。"
         },
         "automated-drum-delivery-system": {
-            "title": "自动滚筒投放系统 (ADDS)",
-            "description": "自动滚筒投放系统容纳滚筒，并在比赛开始 10 秒后以 7 秒的间隔将它们释放到滚筒投放区。"
+            "title": "圆筒投放器 ADDS",
+            "description": "圆筒投放器容纳圆筒，并在比赛开始 10 秒后以 7 秒的间隔将它们释放到圆筒投放区。"
         },
         "drum-delivery-zone": {
-            "title": "滚筒投放区",
-            "description": "滚筒投放区容纳两个自动滚筒投放系统 (ADDS)，它们都位于共享仓库区周围。滚筒被释放到该区域后可以自由滚动。"
+            "title": "圆筒投放区 Drum Delivery Zone",
+            "description": "圆筒投放区容纳两个圆筒投放器 (ADDS)，它们都位于共享仓库区周围。圆筒被释放到该区域后可以自由滚动。"
         },
         "access-ramp": {
-            "title": "通行坡道",
-            "description": "通行坡道是从下方起始区通往上层仓库的斜坡。"
+            "title": "斜坡 Access Ramp",
+            "description": "斜坡是从下层启动盒通往仓库上层的通道。"
         },
         "large-red-crate": {
-            "title": "大型红色板条箱",
-            "description": "大型红色板条箱与绿色板条箱在两个起始位置中随机放置。可以在计分表指定区域得分，或放置在这些区域的其他立方体或托盘上。"
+            "title": "大红箱 Large Red Crate",
+            "description": "大红箱与大绿箱在两个起始位置中随机放置。可以在计分表指定区域得分，或放置在这些区域的其他立方体或托盘上。"
         },
         "large-green-crate": {
-            "title": "大型绿色板条箱",
-            "description": "大型绿色板条箱与红色板条箱在两个起始位置中随机放置。可以在计分表指定区域得分，或放置在这些区域的其他立方体或托盘上。"
+            "title": "大绿箱 Large Green Crate",
+            "description": "大绿箱与大红箱在两个起始位置中随机放置。可以在计分表指定区域得分，或放置在这些区域的其他立方体或托盘上。"
         },
         "large-brown-crate": {
-            "title": "大型棕色板条箱",
-            "description": "大型棕色板条箱起始于共享仓库区。这些是万能板条箱，可以在计分表指定区域得分，或放置在这些区域的其他立方体或托盘上。"
+            "title": "大棕箱 Large Brown Crate",
+            "description": "大棕箱起始于共享仓库区。这些是万能板条箱，可以在计分表指定区域得分，或放置在这些区域的其他立方体或托盘上。"
         },
         "small-red-crate": {
-            "title": "小型红色板条箱",
-            "description": "小型红色板条箱可以在计分表指定区域得分，或放置在这些区域的其他立方体或托盘上。"
+            "title": "小红箱 Small Red Crates",
+            "description": "小红箱可以在计分表指定区域得分，或放置在这些区域的其他立方体或托盘上。"
         },
         "small-green-crate": {
-            "title": "小型绿色板条箱",
-            "description": "小型绿色板条箱可以在计分表指定区域得分，或放置在这些区域的其他立方体或托盘上。"
+            "title": "小绿箱 Small Green Crates",
+            "description": "小绿箱可以在计分表指定区域得分，或放置在这些区域的其他立方体或托盘上。"
         },
         "small-yellow-crate": {
-            "title": "小型黄色板条箱",
-            "description": "小型黄色板条箱可以在计分表指定区域得分，或放置在这些区域的其他立方体或托盘上。"
+            "title": "小黄箱 Small Yellow Crate",
+            "description": "小黄箱可以在计分表指定区域得分，或放置在这些区域的其他立方体或托盘上。"
         },
         "small-crate-stack": {
-            "title": "小型板条箱堆叠",
-            "description": "由红色、黄色和绿色小型板条箱组成的堆叠，起始于每个滚筒存储柱前方。堆叠中板条箱的顺序是随机的。单个板条箱可以在计分表指定区域得分，或放置在这些区域的其他立方体或托盘上。"
+            "title": "小型板条箱堆叠 Small Crate Stack",
+            "description": "由小红箱、小黄箱和小绿箱组成的堆叠，起始于每个圆筒存储器前方。堆叠中板条箱的顺序是随机的。单个板条箱可以在计分表指定区域得分，或放置在这些区域的其他立方体或托盘上。"
         },
         "drums": {
-            "title": "滚筒",
-            "description": "滚筒有粉色和蓝色两种。它们以随机顺序起始于自动滚筒投放系统中。将在比赛开始 10 秒后以 7 秒间隔释放。当分类放置在滚筒存储柱上时得分最高。"
+            "title": "圆筒 Drums",
+            "description": "圆筒有粉色和蓝色两种。它们以随机顺序起始于圆筒投放器中。将在比赛开始 10 秒后以 7 秒间隔释放。当分类放置在圆筒存储器上时得分最高。"
         },
         "traffic-cone": {
-            "title": "交通锥",
-            "description": "橙色交通锥放置在沿着中央长黑色胶带线的两个不同交叉口。在上方起始区得分最高。"
+            "title": "交通锥 Traffic Cone",
+            "description": "橙色交通锥放置在沿着中央长黑色胶带线的两个不同交叉口。在上层启动盒得分最高。"
         },
         "blue-packaging-material": {
-            "title": "蓝色包装材料",
-            "description": "蓝色包装材料沿着距离下方起始区最远的长黑色胶带线每 6 英寸放置一个。在包装材料箱中分类或配对时得分最高。"
+            "title": "蓝色包装材料 Blue Packaging Material",
+            "description": "蓝色包装材料沿着距离下层启动盒最远的长黑色胶带线每 6 英寸放置一个。在包装箱中分类或配对时得分最高。"
         },
         "orange-packaging-material": {
-            "title": "橙色包装材料",
-            "description": "橙色包装材料沿着距离下方起始区最近的长黑色胶带线每 6 英寸放置一个。在包装材料箱中分类或配对时得分最高。"
+            "title": "橙色包装材料 Orange Packaging Material",
+            "description": "橙色包装材料沿着距离下层启动盒最近的长黑色胶带线每 6 英寸放置一个。在包装箱中分类或配对时得分最高。"
         },
         "packaging-material-pair": {
-            "title": "包装材料配对",
-            "description": "这些配对起始于上层仓库的长黑色胶带线上。作为包装材料箱中的配对组合时得分最高。"
+            "title": "橙色和蓝色包装材料 Orange & Blue Packaging Material",
+            "description": "这些配对起始于仓库上层的长黑色胶带线上。作为包装箱中的配对组合时得分最高。"
         },
         "pallet": {
-            "title": "储物托盘",
+            "title": "托盘 Pallets",
             "description": "木制托盘平台。板条箱可以放置在这些托盘上进行分类或获得额外分数和倍数。"
         },
         "botguy": {
-            "title": "机器人 (Botguy)",
-            "description": "机器人起始于共享仓库区中央，面向从观众席看的桌面右侧。可以在多个区域得分。"
+            "title": "Botguy",
+            "description": "Botguy 起始于共享仓库区中央，面向从观众席看的桌面右侧。可以在多个区域得分。"
         }
     },
     "hotspots": [
